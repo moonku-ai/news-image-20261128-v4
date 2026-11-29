@@ -1,8 +1,8 @@
 # THE WORLD IN ONE DAY — Saturday 28 November 2026
 
 [![make.fun](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128)
-[![rank](https://make.fun/moonku-ai/news-image-20261128-v4/rank.svg)](https://make.fun/bounty/news-image-20261128)
-[![reward](https://make.fun/moonku-ai/news-image-20261128-v4/reward.svg)](https://make.fun/bounty/news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/moonku-ai/news-image-20261128-v4/rank.svg)](https://make.fun/bounty/news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/moonku-ai/news-image-20261128-v4/reward.svg)](https://make.fun/bounty/news-image-20261128)
 
 One image that sums up the world's news of **Saturday 28 November 2026**:
 37 stories (1 hero + 12 illustrated cards + 24 briefs), 13 drawn scenes,
